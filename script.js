@@ -9,7 +9,7 @@ const DADOS = {
       paragrafo2: "estou em Busca de mais conhecimento e aprendizado, para poder cursar e melhorar meu futuro",
       timeline: [
         { data: "2024", texto: "Início do curso de <strong>Desenvolvimento de Sistemas</strong>." },
-        { data: "2024", texto: "Primeiro projeto em equipe: <strong>nFUTshop</strong>." },
+        { data: "2024", texto: "Primeiro projeto em equipe: <strong>FUTshop</strong>." },
         { data: "2025", texto: "Aprofundamento em <strong>Front end</strong> e <strong>Back end</strong>." }
       ]
     },
